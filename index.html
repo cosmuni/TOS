@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – CosmUni</title>
+<style>
+  :root { color-scheme: light dark; --grund:#eceff4; --karte:#fff; --text:#1e2530; --leise:#4f5b6e; --akzent:#34548a; --rand:#d5dbe5; }
+  @media (prefers-color-scheme: dark) { :root { --grund:#2c3441; --karte:#353f4e; --text:#eef1f6; --leise:#aab4c4; --akzent:#b9cef8; --rand:#3e4859; } }
+  body { margin:0; background:var(--grund); color:var(--text); font:17px/1.6 system-ui, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { line-height:1.2; margin-bottom:4px; } h2 { font-size:1.25rem; margin:0 0 8px; } h3 { font-size:1.05rem; margin:20px 0 4px; }
+  section { background:var(--karte); border:1px solid var(--rand); border-radius:16px; padding:20px 24px; margin-top:20px; }
+  .leise { color:var(--leise); } a { color:var(--akzent); } li { margin:4px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Datenschutzerklärung</h1>
+<p class="leise">Android-App „CosmUni“ (app.studyorbit.companion) · Stand: 23.12.2026</p>
+
+<section>
+<h2>Kurz gesagt</h2>
+<ul>
+  <li>Deine Studiendaten liegen auf deinem Gerät. Ich als Entwickler bekomme sie nicht und betreibe keinen Server für die App.</li>
+  <li>Die App hat kein eigenes Benutzerkonto, keine Werbung, keine Statistik über dein Verhalten und keine automatischen Absturzberichte.</li>
+  <li>Daten verlassen das Gerät nur über Funktionen, die du selbst einrichtest oder benutzt, etwa Stundenplan, Cloud-Sicherung oder Teilen. Dazu kommt die Gerätesicherung von Android, wenn sie bei dir eingeschaltet ist.</li>
+</ul>
+</section>
+
+<section>
+<h2>1. Daten auf deinem Gerät</h2>
+<p>Die App speichert, was du eingibst oder einfügst, in ihrem eigenen Ordner auf dem Gerät:</p>
+<ul>
+  <li>Fächer, Noten, Prüfungen, Aufgaben und Termine</li>
+  <li>Mitschriften mit Handschrift, Text, Fotos, Bildern, PDFs und anderen Anhängen</li>
+  <li>Messwerte aus Versuchen, Eingaben und Verlauf der Rechner</li>
+  <li>Einstellungen der App, auch der Link zu deinem Stundenplan</li>
+</ul>
+<p>Diese Dateien verschlüsselt die App nicht zusätzlich. Es gilt der Schutz deines Geräts, zum Beispiel die Bildschirmsperre.</p>
+<p>Zugangsdaten für die Cloud (Benutzername und App-Passwort der Nextcloud, E-Mail-Adresse und Kennung deines Google-Kontos) speichert die App nur verschlüsselt (AES-GCM, Schlüssel im Android Keystore). Ein Google-Passwort bekommt die App nie zu sehen.</p>
+<p>Das Widget „Heute“ zeigt Termine und Fristen auf dem Startbildschirm, wenn du es dort hinzufügst.</p>
+</section>
+
+<section>
+<h2>2. Wann Daten das Gerät verlassen</h2>
+
+<h3>Stundenplan über einen iCal-Link</h3>
+<p>Trägst du einen Kalender-Link ein, ruft die App ihn beim Server deiner Hochschule oder deines Kalenderanbieters ab, danach auch im Hintergrund etwa alle 6 Stunden. Der Server erfährt dabei wie bei jedem Abruf deine IP-Adresse, den Zeitpunkt, den Link und die Kennung „HochschulApp“. Der Kalender wird auf dem Gerät gespeichert. Deine eigenen Termine werden nicht dorthin geschickt.</p>
+<p>Beginnt der Link mit <strong>http://</strong> statt https://, ist die Übertragung nicht verschlüsselt. Nimm wenn möglich einen https-Link. Entfernst du den Link, endet der Abruf.</p>
+
+<h3>Sicherung in deiner Nextcloud</h3>
+<p>Verbindest du eine Nextcloud, überträgt die App die in Abschnitt 1 genannten Daten an den Server, den du einträgst, außer den Zugangsdaten. Die gehen nur zur Anmeldung an diesen Server. Gesichert wird, wenn du es auslöst, kurz nach Änderungen und etwa alle 6 Stunden. Die Verbindung ist immer verschlüsselt (https). Für den Server ist sein Betreiber verantwortlich.</p>
+
+<h3>Sicherung in deinem Google Drive</h3>
+<p>Verbindest du Google Drive, überträgt die App dieselben Daten verschlüsselt (https) in dein eigenes Google Drive. Die Anmeldung läuft über die Google Play-Dienste. Die App liest dabei die E-Mail-Adresse und eine Kennung deines Kontos, um das richtige Konto anzusprechen. Beides bleibt auf dem Gerät. Der Zugriff ist auf Dateien beschränkt, die mit der App angelegt oder geöffnet wurden (Berechtigung „drive.file“); deine übrigen Dateien sieht sie nicht.</p>
+<p>Google verarbeitet die Daten nach seiner <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung</a>. Dabei können Daten auch außerhalb der EU verarbeitet werden.</p>
+<p>Die Nutzung der von Google-APIs erhaltenen Daten durch CosmUni entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> einschließlich der Anforderungen zur eingeschränkten Nutzung („Limited Use“).</p>
+
+<h3>Gerätesicherung von Android</h3>
+<p>Ist auf deinem Gerät die Sicherung von Android eingeschaltet, kann Android auch Daten dieser App in deinem Google-Konto sichern oder beim Gerätewechsel übertragen. Die Cloud-Zugangsdaten sind davon ausgenommen. Abschalten kannst du das in den Einstellungen deines Geräts.</p>
+
+<h3>Teilen, Exportieren und Links</h3>
+<p>Teilst du ein Diagramm, exportierst du eine Datei, öffnest du einen Anhang oder tippst du auf einen Link, gibt die App die betreffenden Daten an die App oder den Speicherort, den du auswählst oder der auf deinem Gerät dafür eingestellt ist. Dort gelten deren Datenschutzregeln.</p>
+</section>
+
+<section>
+<h2>3. Kamera, Dateien und Zwischenablage</h2>
+<p>Für ein Foto öffnet CosmUni die Kamera-App deines Geräts und übernimmt nur das Foto, das du dort bestätigst. CosmUni greift nicht selbst auf die Kamera zu. Bilder und Dateien liest die App nur, wenn du sie auswählst oder hineinziehst. Aus der Zwischenablage fügt sie Inhalte nur ein, wenn du das auslöst.</p>
+</section>
+
+<section>
+<h2>4. Berechtigungen</h2>
+<ul>
+  <li><strong>Internet und Netzwerkstatus:</strong> Stundenplan laden, Cloud-Sicherung, prüfen, ob WLAN oder Internet da ist</li>
+  <li><strong>Start nach dem Einschalten, Gerät kurz wach halten, Vordergrunddienst:</strong> kommen von der Android-Bibliothek WorkManager, die Stundenplan und Sicherung im Hintergrund ausführt</li>
+</ul>
+<p>Standort, Kontakte, Mikrofon und Kamera fragt die App nicht an.</p>
+</section>
+
+<section>
+<h2>5. Rechtsgrundlage</h2>
+<p>Soweit bei den Funktionen personenbezogene Daten verarbeitet werden, geschieht das, um die von dir gewünschte Funktion bereitzustellen (Art. 6 Abs. 1 lit. b DSGVO). Schreibst du mir eine E-Mail, verwende ich deine Angaben, um dir zu antworten (Art. 6 Abs. 1 lit. f DSGVO), und lösche sie, wenn sie nicht mehr gebraucht werden und keine Aufbewahrungspflicht besteht.</p>
+</section>
+
+<section>
+<h2>6. Löschen</h2>
+<ul>
+  <li>Einzelne Inhalte löschst du direkt in der App. Alles auf dem Gerät verschwindet, wenn du die App deinstallierst oder ihre Daten in den Android-Einstellungen löschst.</li>
+  <li><strong>In der Cloud bleiben Sicherungen liegen</strong>, auch wenn du etwas in der App löschst oder die Verbindung trennst. Mit „Aufräumen“ entfernt die App lokal gelöschte Dateien auch dort, in Google Drive zunächst in den Papierkorb. Den ganzen Ordner löschst du selbst in deiner Nextcloud oder in Google Drive.</li>
+  <li>Mit „Zugang entfernen“ löscht die App die gespeicherten Zugangsdaten. Bei Google versucht sie außerdem, die Freigabe zu widerrufen; prüfen kannst du das in deinem Google-Konto.</li>
+</ul>
+<p>Weil ich keine Daten aus der App bekomme, kann ich sie auch nicht für dich löschen.</p>
+</section>
+
+<section>
+<h2>7. Deine Rechte</h2>
+<p>Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Schreib dazu an die unten genannte E-Mail-Adresse. Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>
+</section>
+
+<section>
+<h2>8. Diese Internetseite</h2>
+<p>Diese Seite liegt bei GitHub Pages (GitHub Inc., USA). Beim Aufruf verarbeitet GitHub technische Daten wie deine IP-Adresse. Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>. Ich selbst setze hier keine Cookies und keine Statistik ein.</p>
+</section>
+
+<section>
+<h2>9. Änderungen</h2>
+<p>Ändert sich, wie die App mit Daten umgeht, passe ich diese Seite an. Es gilt die hier veröffentlichte Fassung.</p>
+</section>
+
+<section>
+<h2>10. Verantwortlich</h2>
+<p>Max Hellweg<br>
+E-Mail: <a href="mailto:cosmuni.support@gmail.com">cosmuni.support@gmail.com</a></p>
+</section>
+</main>
+</body>
+</html>
